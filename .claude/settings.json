@@ -1,0 +1,20 @@
+{
+  "enabledPlugins": {
+    "astryx@astryx": true,
+    "unslop@unslop": true
+  },
+  "extraKnownMarketplaces": {
+    "astryx": {
+      "source": {
+        "source": "github",
+        "repo": "meta/astryx"
+      }
+    },
+    "unslop": {
+      "source": {
+        "source": "github",
+        "repo": "0design/unslop-skill"
+      }
+    }
+  }
+}
